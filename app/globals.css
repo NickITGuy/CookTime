@@ -1,0 +1,121 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #f3f6fc 0%, #eef5ff 100%);
+  color: #1a1d27;
+}
+
+.page {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+  display: grid;
+  gap: 1.2rem;
+}
+
+.card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 1.2rem;
+  box-shadow: 0 8px 30px rgba(20, 28, 45, 0.08);
+}
+
+h1,
+h2 {
+  margin-top: 0;
+}
+
+p {
+  line-height: 1.35;
+}
+
+.actions {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.8rem;
+}
+
+.form {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.split {
+  display: grid;
+  gap: 0.8rem;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.field {
+  display: grid;
+  gap: 0.35rem;
+}
+
+input,
+button {
+  font: inherit;
+}
+
+input {
+  padding: 0.6rem 0.7rem;
+  border: 1px solid #ccd3e0;
+  border-radius: 9px;
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  background: #1d67ff;
+  color: white;
+  padding: 0.65rem 0.9rem;
+  cursor: pointer;
+}
+
+button.ghost {
+  background: #eef2ff;
+  color: #203067;
+}
+
+.timeline,
+.events {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.timeline li,
+.events li {
+  border: 1px solid #e1e6f0;
+  border-radius: 10px;
+  padding: 0.8rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.timeline p,
+.events p {
+  margin: 0.3rem 0;
+}
+
+.time {
+  font-weight: 700;
+  min-width: 72px;
+  color: #213c94;
+}
+
+.error {
+  color: #b00020;
+  margin-top: 0.8rem;
+}
